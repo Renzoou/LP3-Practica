@@ -1,0 +1,5 @@
+Cada programa es un solo archivo. En VS Code: abrir el archivo y presionar Run.
+Por terminal, dentro de esta carpeta:  java Act1Observer.java   (igual con los demas)
+
+Prop2Descuentos es un menu. Para obtener la salida del informe escriba, una por linea:
+1, Teclado, 100, 1, Teclado, 100, 2, c, 0
