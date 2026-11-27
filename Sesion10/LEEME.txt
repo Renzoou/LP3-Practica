@@ -1,0 +1,25 @@
+Practica 10 - Java Swing Avanzado
+
+Abra la Terminal DENTRO de esta carpeta (los programas buscan aqui sonidos, imagenes y video).
+
+Programas sin video:
+  java App.java
+  java AppGraficos.java
+  java AppGraficos2D.java
+  java AppGraficoBarras.java
+  java AppAudio.java
+  java SimilarBinding.java
+  java SimilarGraficos.java
+  java SimilarMultimedia.java
+  java Ejercicio1Producto.java
+  java Ejercicio2Temperatura.java
+  java Ejercicio3Efectos.java
+  java Ejercicio4Reproductor.java
+
+Programas con video (necesitan el SDK de JavaFX):
+  1. Descargue el SDK 21 para macOS desde https://gluonhq.com/products/javafx/
+     (elija aarch64 si "uname -m" dice arm64, o x64 si dice x86_64).
+  2. Descomprima en Descargas y anote el nombre de la carpeta creada.
+  3. Ejecute, cambiando 21.x.x por su version:
+     java --module-path ~/Downloads/javafx-sdk-21.x.x/lib --add-modules javafx.media,javafx.swing VideoExample.java
+     java --module-path ~/Downloads/javafx-sdk-21.x.x/lib --add-modules javafx.media,javafx.swing SimilarVideo.java
