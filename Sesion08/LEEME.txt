@@ -1,0 +1,3 @@
+PRÁCTICA N° 08 - Bases de Datos SQLite y JDBC en Java
+
+La clave para confirmar cambios es: 1234
